@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+fitness_tracker.db
+food_cache.json
+.env
+

@@ -1,0 +1,596 @@
+activity,intensity,met_value
+running,moderate,4.2
+running,high,11.48
+walking,low,2.25
+walking,moderate,4.18
+walking,high,7.94
+cycling,low,2.3
+cycling,moderate,4.75
+cycling,high,10.06
+swimming,moderate,5.23
+swimming,high,9.75
+hiking,moderate,4.8
+hiking,high,7.4
+jogging,moderate,4.8
+jogging,high,7.5
+sprinting,high,15.0
+stair climbing,moderate,4.5
+stair climbing,high,7.9
+elliptical,moderate,5.0
+elliptical,high,9.0
+rowing machine,moderate,5.0
+rowing machine,high,9.95
+ski machine,high,6.8
+jumping rope,high,10.58
+jumping jacks,moderate,3.8
+jumping jacks,high,7.5
+burpees,high,8.0
+mountain climbers,high,8.0
+squats,moderate,3.0
+squats,high,6.5
+lunges,moderate,3.8
+lunges,high,6.5
+push-ups,moderate,3.8
+push-ups,high,7.5
+pull-ups,moderate,3.8
+pull-ups,high,7.5
+sit-ups,moderate,3.8
+sit-ups,high,7.5
+plank,low,2.8
+plank,moderate,3.8
+crunches,low,2.8
+kettlebell swings,high,9.8
+battling ropes,high,7.5
+aerobics,moderate,5.1
+aerobics,high,8.58
+step aerobics,moderate,5.5
+step aerobics,high,7.8
+zumba,moderate,5.5
+zumba,high,6.5
+dancing,moderate,4.57
+dancing,high,8.14
+ballet,moderate,5.0
+ballet,high,6.55
+jazz dance,moderate,4.5
+jazz dance,high,6.8
+tap dance,moderate,4.8
+hip hop dance,high,7.0
+salsa dancing,moderate,4.8
+salsa dancing,high,6.3
+ballroom dancing,moderate,3.0
+ballroom dancing,high,5.5
+square dancing,moderate,5.5
+belly dancing,moderate,4.5
+yoga,low,2.2
+yoga,moderate,3.5
+yoga,high,8.0
+hot yoga,moderate,3.0
+power yoga,moderate,4.0
+pilates,low,2.3
+pilates,moderate,3.5
+stretching,low,2.3
+tai chi,low,1.5
+tai chi,moderate,3.3
+weight training,moderate,4.0
+weight training,high,7.43
+circuit training,moderate,5.0
+circuit training,high,7.5
+bodyweight exercises,moderate,3.0
+bodyweight exercises,high,6.5
+crossfit,high,8.0
+hiit,high,9.0
+boxing,moderate,5.8
+boxing,high,9.1
+kickboxing,high,7.3
+martial arts,moderate,5.3
+martial arts,high,11.97
+karate,high,10.3
+judo,high,11.3
+taekwondo,high,14.3
+fencing,moderate,6.0
+fencing,high,9.8
+wrestling,high,6.0
+basketball,moderate,5.4
+basketball,high,7.68
+soccer,high,8.25
+football,low,2.5
+football,moderate,4.0
+football,high,8.0
+baseball,low,2.5
+baseball,moderate,5.0
+softball,moderate,5.0
+volleyball,moderate,4.33
+volleyball,high,8.0
+tennis,moderate,4.75
+tennis,high,7.27
+badminton,moderate,5.5
+badminton,high,8.0
+racquetball,moderate,6.0
+racquetball,high,8.5
+squash,high,9.5
+handball,high,12.0
+table tennis,moderate,4.0
+pickleball,moderate,4.0
+golf,moderate,4.1
+frisbee,moderate,3.0
+ultimate frisbee,high,8.0
+frisbee golf,moderate,3.8
+hockey,high,8.0
+field hockey,high,7.8
+lacrosse,high,8.0
+rugby,high,7.3
+cricket,moderate,4.8
+bowling,moderate,3.4
+bocce ball,moderate,3.3
+shuffleboard,moderate,3.0
+horseshoes,moderate,3.0
+archery,moderate,4.3
+rock climbing,moderate,5.8
+rock climbing,high,8.8
+bouldering,high,8.8
+mountaineering,high,9.65
+skiing,moderate,4.3
+skiing,high,9.32
+snowboarding,moderate,4.3
+snowboarding,high,7.27
+cross-country skiing,high,9.8
+snowshoeing,moderate,5.3
+snowshoeing,high,10.0
+sledding,high,7.0
+ice skating,moderate,5.5
+ice skating,high,9.0
+ice skating,high,13.8
+roller skating,high,7.0
+rollerblading,high,9.5
+skateboarding,moderate,5.0
+skateboarding,high,6.0
+surfing,moderate,3.0
+surfing,high,5.9
+paddleboarding,moderate,4.2
+paddleboarding,high,8.1
+kayaking,moderate,5.0
+kayaking,high,11.25
+canoeing,moderate,4.0
+canoeing,high,9.75
+rowing,high,15.5
+sailing,moderate,3.6
+sailing,high,6.9
+windsurfing,moderate,5.0
+windsurfing,high,12.5
+water aerobics,moderate,4.8
+water aerobics,high,7.5
+water jogging,high,9.8
+water walking,low,2.5
+water walking,moderate,4.8
+water walking,high,6.8
+snorkeling,moderate,5.0
+scuba diving,moderate,5.7
+scuba diving,high,6.9
+fishing,low,1.92
+fishing,moderate,3.8
+fishing,high,6.0
+hunting,low,2.33
+hunting,moderate,4.5
+hunting,high,9.65
+horseback riding,low,1.95
+horseback riding,moderate,4.9
+horseback riding,high,7.43
+bench press,moderate,4.0
+bench press,high,7.0
+deadlift,moderate,5.0
+deadlift,high,8.0
+barbell squats,moderate,3.5
+barbell squats,high,6.5
+leg press,moderate,3.5
+leg press,high,6.0
+leg extension,moderate,3.0
+leg curl,moderate,3.0
+calf raises,moderate,3.0
+shoulder press,moderate,3.5
+shoulder press,high,6.0
+lateral raises,moderate,3.0
+front raises,moderate,3.0
+upright rows,moderate,3.5
+barbell rows,moderate,4.0
+barbell rows,high,6.5
+lat pulldown,moderate,3.5
+lat pulldown,high,6.0
+chin-ups,moderate,3.8
+chin-ups,high,7.5
+dips,moderate,4.0
+dips,high,7.0
+tricep extensions,moderate,3.0
+tricep pushdown,moderate,3.0
+bicep curls,moderate,3.0
+hammer curls,moderate,3.0
+preacher curls,moderate,3.0
+russian twists,moderate,3.5
+leg raises,moderate,3.5
+hanging leg raises,moderate,4.0
+hanging leg raises,high,6.0
+cable crossovers,moderate,3.5
+pec deck,moderate,3.5
+chest flys,moderate,3.5
+incline press,moderate,4.0
+incline press,high,6.5
+decline press,moderate,4.0
+decline press,high,6.5
+hip thrusts,moderate,4.0
+hip thrusts,high,7.0
+glute bridges,moderate,3.5
+good mornings,moderate,3.5
+trap bar deadlift,moderate,5.0
+trap bar deadlift,high,8.0
+kettlebell snatches,high,8.0
+kettlebell cleans,high,7.0
+medicine ball slams,high,7.5
+medicine ball throws,high,7.0
+tire flips,high,8.0
+sled push,high,7.5
+sled pull,high,7.5
+farmer's walk,moderate,4.5
+farmer's walk,high,7.0
+box jumps,high,8.0
+box jumps,moderate,5.0
+treadmill walking,low,2.3
+treadmill walking,moderate,4.0
+treadmill walking,high,6.5
+treadmill jogging,moderate,4.8
+treadmill jogging,high,7.5
+treadmill running,high,9.5
+treadmill incline walking,moderate,4.5
+treadmill incline walking,high,7.0
+treadmill incline running,high,11.0
+stationary bike,low,2.8
+stationary bike,moderate,5.0
+stationary bike,high,8.5
+spin bike,high,9.0
+recumbent bike,low,2.5
+recumbent bike,moderate,4.5
+recumbent bike,high,7.0
+stair climber,moderate,5.0
+stair climber,high,8.5
+arc trainer,moderate,5.0
+arc trainer,high,8.5
+airdyne bike,high,8.5
+assault bike,high,9.0
+jacobs ladder,high,8.5
+versa climber,high,8.0
+treadwall,high,8.0
+cable machine,moderate,3.5
+functional trainer,moderate,3.5
+smith machine,moderate,4.0
+smith machine,high,6.5
+power rack,moderate,4.0
+power rack,high,7.0
+dumbbell exercises,moderate,3.5
+dumbbell exercises,high,6.0
+barbell exercises,moderate,4.0
+barbell exercises,high,7.0
+ez bar exercises,moderate,3.5
+kettlebell exercises,moderate,4.5
+kettlebell exercises,high,8.0
+medicine ball exercises,moderate,4.0
+medicine ball exercises,high,7.0
+resistance band exercises,low,2.5
+resistance band exercises,moderate,3.5
+resistance band exercises,high,5.5
+bosu ball exercises,moderate,3.5
+bosu ball exercises,high,5.5
+stability ball exercises,low,2.8
+stability ball exercises,moderate,3.5
+stability ball exercises,high,5.5
+balance board exercises,moderate,3.5
+vibration plate,low,2.0
+vibration plate,moderate,3.0
+group fitness class,moderate,4.5
+group fitness class,high,7.0
+bodypump,moderate,5.0
+bodypump,high,7.5
+bodycombat,high,8.0
+bodyattack,high,8.5
+bodybalance,moderate,3.5
+les mills grit,high,9.0
+crossfit wod,high,8.5
+crossfit open,high,9.0
+bootcamp,moderate,5.0
+bootcamp,high,8.0
+hiit class,high,8.5
+tabata,high,11.0
+trx,moderate,4.0
+trx,high,6.5
+suspension training,moderate,4.0
+suspension training,high,6.5
+yoga class,low,2.2
+yoga class,moderate,3.5
+yoga class,high,8.0
+hot yoga class,moderate,3.0
+power yoga class,moderate,4.0
+vinyasa class,low,2.7
+ashtanga yoga,moderate,4.0
+bikram yoga,moderate,3.0
+pilates class,low,2.3
+pilates class,moderate,3.5
+reformer pilates,low,2.5
+reformer pilates,moderate,3.5
+barre class,moderate,4.0
+barre class,high,5.5
+dance fitness,moderate,5.0
+dance fitness,high,7.0
+hip hop dance class,high,7.0
+salsa class,moderate,5.0
+salsa class,high,6.5
+pole fitness,moderate,4.5
+pole fitness,high,6.0
+aerial yoga,moderate,4.0
+aerial silks,moderate,5.0
+aerial silks,high,7.0
+kickboxing class,high,7.5
+boxing class,high,8.0
+muay thai,high,10.3
+brazilian jiu jitsu,high,8.0
+jiu jitsu,high,10.0
+wrestling practice,high,6.0
+judo practice,high,8.0
+karate practice,high,7.5
+taekwondo practice,high,8.5
+krav maga,high,8.0
+self defense class,moderate,5.0
+self defense class,high,7.0
+spin class,high,9.0
+cycle class,high,9.0
+peloton,moderate,5.0
+peloton,high,8.5
+peloton,high,10.0
+rowing class,high,8.0
+orangetheory,high,8.5
+f45,high,8.5
+bootcamp,high,7.5
+parkour,high,8.0
+free running,high,8.5
+calisthenics park,moderate,4.5
+calisthenics park,high,7.0
+gymnastics,moderate,3.8
+gymnastics,high,6.0
+tumbling,high,6.5
+handstand practice,moderate,4.0
+handstand practice,high,6.0
+plyometrics,high,8.0
+box jumps,high,8.0
+depth jumps,high,9.0
+broad jumps,high,7.0
+clapping push-ups,high,7.5
+pike push-ups,moderate,4.0
+pike push-ups,high,6.5
+handstand push-ups,high,7.0
+muscle-ups,high,8.0
+ring dips,high,7.5
+ring rows,moderate,4.0
+ring push-ups,moderate,4.0
+ring push-ups,high,6.5
+parallette exercises,moderate,4.0
+parallettes,high,6.0
+warm-up,low,2.5
+warm-up,moderate,3.5
+cool-down,low,2.0
+foam rolling,low,1.5
+stretching,low,2.3
+stretching,moderate,3.0
+mobility work,low,2.0
+mobility work,moderate,3.0
+prehab exercises,low,2.5
+rehab exercises,low,2.0
+physical therapy,low,2.3
+sauna,low,1.0
+steam room,low,1.0
+cold plunge,low,1.0
+jacuzzi,low,1.0
+gym walking,low,2.0
+gym stretching area,low,1.5
+changing clothes,low,1.8
+showering at gym,low,2.0
+locker room,low,1.5
+rest between sets,low,1.0
+spotting,low,1.8
+cleaning house,low,2.16
+cleaning house,moderate,3.62
+cleaning house,high,6.0
+vacuuming,moderate,3.0
+mopping,low,2.5
+mopping,moderate,3.5
+sweeping,low,2.3
+sweeping,moderate,3.55
+dusting,low,2.5
+washing windows,moderate,3.3
+scrubbing floors,moderate,3.5
+scrubbing floors,high,6.5
+organizing room,moderate,3.0
+laundry,low,2.1
+laundry,moderate,4.0
+ironing,low,1.8
+folding clothes,low,2.0
+making bed,moderate,3.0
+washing dishes,low,2.0
+cooking,low,2.15
+cooking,moderate,3.25
+food preparation,low,2.0
+food preparation,moderate,3.5
+groceries shopping,moderate,3.3
+carrying groceries,moderate,3.5
+carrying groceries upstairs,moderate,5.3
+gardening,low,2.44
+gardening,moderate,4.11
+gardening,high,7.17
+mowing lawn,low,2.5
+mowing lawn,moderate,5.0
+mowing lawn,high,6.0
+raking leaves,moderate,4.0
+weeding,moderate,4.0
+shoveling snow,moderate,5.3
+shoveling snow,high,7.5
+planting,moderate,4.3
+watering plants,low,2.0
+trimming shrubs,moderate,3.55
+yard work,low,2.3
+yard work,moderate,4.0
+yard work,high,6.0
+sweeping garage,moderate,3.0
+washing car,low,2.0
+washing car,moderate,3.5
+home repair,low,2.27
+home repair,moderate,4.1
+home repair,high,6.0
+painting,moderate,4.27
+carpentry,low,2.4
+carpentry,moderate,3.9
+carpentry,high,6.5
+plumbing,moderate,3.0
+moving furniture,moderate,5.8
+carrying boxes,moderate,5.0
+carrying boxes upstairs,high,9.0
+hammering,moderate,3.0
+sanding,moderate,4.5
+caulking,moderate,4.75
+roofing,high,6.0
+child care,low,2.13
+child care,moderate,4.1
+playing with children,moderate,3.5
+playing with children,high,5.8
+carrying child,moderate,2.75
+feeding child,low,2.0
+bathing child,moderate,3.5
+pet care,low,2.5
+pet care,moderate,4.17
+walking dog,moderate,3.0
+playing with dog,moderate,3.5
+playing with dog,high,5.0
+bathing dog,moderate,3.5
+elder care,low,1.8
+elder care,moderate,3.0
+sitting,low,1.2
+lying down,low,1.0
+sleeping,low,1.0
+standing,low,1.46
+standing in line,low,1.3
+sitting at desk,low,1.3
+computer work,low,1.3
+office work,low,1.5
+reading,low,1.0
+writing,low,1.3
+studying,low,1.5
+sitting in class,low,1.8
+meetings,low,1.3
+talking on phone,low,1.3
+texting,low,1.3
+watching tv,low,1.0
+watching movie,low,1.5
+meditating,low,1.0
+eating,low,1.5
+bathing,low,1.5
+showering,low,2.0
+dressing,low,2.8
+grooming,low,2.0
+brushing teeth,low,2.0
+hairstyling,low,2.5
+getting ready for bed,low,2.3
+shopping,low,2.3
+shopping (standing),low,2.5
+mall walking,moderate,3.3
+waiting tables,low,1.8
+bartending,low,1.8
+cashier,low,1.8
+teaching,low,1.8
+teaching exercise class,high,6.8
+massage therapy,moderate,5.5
+hair styling,low,1.8
+police officer,moderate,3.8
+firefighter,high,7.93
+construction,low,2.3
+construction,moderate,4.2
+construction,high,7.0
+farming,low,2.03
+farming,moderate,4.14
+farming,high,7.05
+warehouse work,low,2.3
+warehouse work,moderate,4.3
+mail carrier,low,1.9
+mail carrier,moderate,3.5
+truck driving,low,2.0
+truck loading,high,6.5
+delivery driver,low,2.0
+machine operation,moderate,3.0
+welding,moderate,3.3
+electrical work,moderate,3.3
+janitorial work,low,2.3
+janitorial work,moderate,3.8
+cleaning commercial,moderate,4.3
+cooking (professional),low,2.5
+baking,low,2.0
+baking,moderate,4.0
+butchering,moderate,4.5
+sitting at work,low,1.5
+standing at work,low,1.8
+walking on job,low,2.0
+walking on job,moderate,3.8
+walking on job (brisk),moderate,4.8
+carrying at work,moderate,3.5
+carrying at work,high,4.5
+military marching,moderate,4.1
+military marching,high,7.9
+military training,high,6.5
+shoveling,moderate,5.0
+shoveling,high,7.53
+mining,high,6.5
+steel mill work,high,8.3
+playing musical instrument,low,2.1
+playing drums,moderate,3.4
+playing drums,high,8.3
+piano,low,2.3
+guitar,low,2.0
+guitar,moderate,3.0
+marching band,moderate,4.0
+marching band,high,5.5
+volunteer work,low,1.8
+volunteer work,moderate,3.3
+volunteer work,high,3.5
+video games,low,1.3
+video games,moderate,3.5
+video games,high,6.2
+vr fitness,high,8.8
+sexual activity,low,1.8
+sexual activity,moderate,3.0
+sexual activity,high,5.8
+treadmill desk,low,2.4
+standing desk,low,1.3
+balance ball sitting,low,1.8
+pedal desk,moderate,3.5
+pedal desk,high,5.3
+picnic,low,1.5
+camping,low,2.5
+camping,moderate,3.5
+traveling,low,2.0
+traveling,moderate,3.5
+tourist walking,moderate,3.5
+airplane travel,low,1.8
+waiting in line,low,1.3
+sitting at sports event,low,1.5
+tailgating,low,2.0
+playing catch,low,2.5
+hula hooping,moderate,5.8
+juggling,moderate,4.0
+trampoline,high,8.3
+trampoline (competitive),high,10.3
+hopscotch,moderate,5.8
+foursquare,moderate,5.8
+dodgeball,moderate,5.8
+kickball,high,7.0
+tetherball,moderate,5.8
+ice fishing,low,2.0
+sauna,low,1.0
+whirlpool,low,1.3
+hot tub,low,1.0
+sitting in car,low,1.3
+riding bus,low,1.3
+motorcycle riding,low,2.8
+driving car,low,2.0
+flying plane,low,1.8
